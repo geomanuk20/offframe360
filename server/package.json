@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "build": "echo 'OFFFRAME360 server ready'"
+    "build": "npm --prefix ../client install --include=dev && npm --prefix ../client run build"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
